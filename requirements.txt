@@ -1,0 +1,5 @@
+# weather-cli uses Python standard library only.
+# No external packages required to run the app.
+
+# ── Development / Testing (optional) ──────────────────────────────────────────
+pytest>=7.0
